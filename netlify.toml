@@ -1,0 +1,25 @@
+# Configurazione Netlify per mgintegration.it
+# A ogni push su GitHub Netlify esegue il comando qui sotto e pubblica la cartella public/.
+
+[build]
+  publish = "public"
+  # Riscrive le card degli agenti dentro catalogo.html a partire da assets/js/agenti.js,
+  # così il catalogo è sempre aggiornato anche per chi non esegue JavaScript (crawler AI, Bing).
+  command = "node tools/prerender-catalogo.js"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Intestazioni di sicurezza (uguali a quelle del sito pubblicato a dicembre 2026)
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+
+# CSS, JS, font e immagini in cache per una settimana
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

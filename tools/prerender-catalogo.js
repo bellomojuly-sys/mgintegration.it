@@ -11,7 +11,7 @@ var fs = require("fs");
 var path = require("path");
 var vm = require("vm");
 
-var root = path.join(__dirname, "..");
+var root = path.join(__dirname, "..", "public");
 var sandbox = { window: {} };
 vm.runInNewContext(fs.readFileSync(path.join(root, "assets/js/agenti.js"), "utf8"), sandbox);
 var MGC = require(path.join(root, "assets/js/agenti-card.js"));
