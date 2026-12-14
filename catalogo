@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>Catalogo agenti AI – MG Integration</title>
+<meta name="description" content="Tutti gli agenti AI di MG Integration divisi per area, con le ore di lavoro che ti fanno risparmiare ogni mese. Trova quello che risolve il tuo problema.">
+<meta property="og:title" content="Catalogo agenti AI – MG Integration">
+<meta property="og:description" content="Gli agenti AI per piccole imprese, divisi per area di lavoro.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:url" content="https://mgintegration.it/catalogo">
+<meta property="og:site_name" content="MG Integration">
+<meta property="og:image" content="https://mgintegration.it/assets/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="MG Integration – Agenti AI e automazioni per piccole imprese">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://mgintegration.it/catalogo">
+<link rel="apple-touch-icon" href="/assets/img/logo-mg.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0b090c">
+<link rel="icon" type="image/png" href="assets/img/logo-mg.png">
+<link rel="stylesheet" href="assets/css/fonts.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="page">
+<a href="#contenuto" class="skip">Vai al contenuto</a>
+<header class="nav sticky" id="top">
+<div class="nav-in wrap">
+<a aria-label='MG Integration, torna alla home' class='brand' href='/#top'><img src="assets/img/logo-mg.png" alt="" width="52" height="34"><span>INTEGRATION</span></a>
+<nav class="navlinks" aria-label="Menu principale">
+<a href='/'>Home</a>
+<a href='/#servizi'>Servizi</a>
+<a aria-current='page' href='/catalogo'>Catalogo agenti</a>
+<a href='/#valori'>Valori</a>
+<a href='/chi-siamo'>Chi siamo</a>
+<a href='/#contatti'>Contatti</a>
+</nav>
+<div class="navright">
+<a class='navcta' href='/#contatti'>Prenota una chiamata conoscitiva gratuita</a>
+<button type="button" class="menubtn" aria-expanded="false" aria-controls="menu-mobile" aria-label="Apri il menu"><svg class="ic" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div>
+</div>
+</header>
+<div class="mmenu" id="menu-mobile" role="dialog" aria-modal="true" aria-label="Menu">
+<button type="button" class="close" aria-label="Chiudi il menu"><svg class="ic" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg></button>
+<a href='/'>Home</a>
+<a href='/#servizi'>Servizi</a>
+<a aria-current='page' href='/catalogo'>Catalogo agenti</a>
+<a href='/#valori'>Valori</a>
+<a href='/chi-siamo'>Chi siamo</a>
+<a href='/#contatti'>Contatti</a>
+<a class='cta' href='/#contatti'>Prenota una chiamata conoscitiva gratuita</a>
+</div>
+
+<main id="contenuto">
+<section class="cat-hero wrap">
+<p class="crumb"><a href='/'>Home</a> / Catalogo agenti</p>
+<h1>Il catalogo degli agenti: <span class="iri">trova quello che risolve il tuo problema.</span></h1>
+<p class="lead">Gli agenti sono divisi per area di lavoro. Leggi la domanda in cima a ogni scheda: se ti ci riconosci, quell'agente fa per te. Ognuno viene adattato ai tuoi strumenti e al tuo modo di lavorare. Su ogni scheda trovi quante ore al mese ti restituisce.</p>
+<div class="btns" style="margin-top:28px">
+<a class='cta' href='/#contatti'>Parliamone in 15 minuti, gratis <svg class="ic" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7l7 7l-7 7"/></svg></a>
+<a href="#solo-premium" class="ghost">Vai agli agenti Solo Premium</a>
+</div>
+</section>
+
+<div class="sortbar wrap" role="group" aria-label="Ordina il catalogo"><span class="sort-l">Ordina</span><button type="button" data-sort="area" aria-pressed="true">Per area</button><button type="button" data-sort="ore" aria-pressed="false">Più ore risparmiate</button></div>
+
+<nav class="areabar" aria-label="Aree del catalogo"><div class="wrap" id="areabar"></div></nav>
+
+<div id="catalogo-aree"></div>
+<noscript><p class="lead wrap" style="margin-top:24px">Attiva JavaScript per vedere il catalogo degli agenti.</p></noscript>
+
+<section class="premium" id="solo-premium" aria-labelledby="h-premium">
+<div class="wrap">
+<div class="eyebrow">Solo Premium</div>
+<h2 id="h-premium">Gli agenti più avanzati, per chi vuole un percorso completo.</h2>
+<p class="lead">Questi agenti si collegano in profondità a telefono, gestionale e processi interni: per questo li costruiamo solo all'interno del pacchetto Premium, insieme all'analisi dei tuoi processi.</p>
+<div class="ag-grid" id="premium-agenti"></div>
+<div class="prem-cta">
+<a class='dark' href='/#contatti'>Richiedi Premium <svg class="ic" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7l7 7l-7 7"/></svg></a>
+<p>Prezzo e dettagli si definiscono insieme nella prima consulenza. <a href='/#servizi' style='color:inherit;text-decoration:underline;text-underline-offset:3px'>Confronta i pacchetti</a></p>
+</div>
+</div>
+</section>
+
+<section class="section wrap" style="padding-bottom:80px">
+<div class="box contact">
+<div>
+<div class="eyebrow">Non trovi il tuo problema?</div>
+<h2>Raccontaci cosa ti porta via tempo.</h2>
+<p class="lead">Ogni agente nasce da un'attività che già svolgi. Se la tua non è in elenco, la progettiamo insieme.</p>
+</div>
+<div style="justify-content:center">
+<a class='cta' href='/#contatti' style='align-self:flex-start'>Prenota la chiamata gratuita <svg class="ic" aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7l7 7l-7 7"/></svg></a>
+<p class="contact-links"><a href="mailto:info@mgintegration.it">info@mgintegration.it</a><a href="tel:+393714785102">+39 371 478 5102</a></p>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer wrap">
+<img src="assets/img/logo-mg-integration.png" alt="MG Integration" width="79" height="60" loading="lazy">
+<nav aria-label="Link del sito"><a href='/#servizi'>Servizi</a><a href='/catalogo'>Catalogo agenti</a><a href='/chi-siamo'>Chi siamo</a><a href='/#contatti'>Contatti</a><a href="mailto:info@mgintegration.it">info@mgintegration.it</a><a href='/privacy'>Privacy policy</a><a href='/cookie'>Cookie policy</a></nav>
+<span>© <span id="anno">2026</span> MG Integration</span>
+</footer>
+
+</div>
+<script src="assets/js/agenti.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
