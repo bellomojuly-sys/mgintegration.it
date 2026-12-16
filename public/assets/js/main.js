@@ -260,7 +260,7 @@ var MG_BOOKING_URL = "";
       set("lab-job", count > 1 ? "Quali attività vuoi automatizzare?" : "Quale attività vuoi automatizzare?");
       var hint = document.getElementById("calc-hint");
       hint.hidden = count !== 2;
-      hint.textContent = "Con 2 agenti scegli già il Pro: allo stesso prezzo gli agenti sono 3.";
+      hint.textContent = "Con 2 agenti il terzo è in regalo, fino al 1° marzo.";
       calc();
     };
     var calc = function () {
