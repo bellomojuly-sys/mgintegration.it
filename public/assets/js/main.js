@@ -216,10 +216,10 @@ var MG_BOOKING_URL = "";
   var rows = document.getElementById("calc-rows");
   if (rows) {
     var PACK = {
-      Standard: { setup: 149.99, canone: 24.99 },
-      Pro: { setup: 259.99, canone: 34.99 }
+      Standard: { setup: 169.99, canone: 34.99 },
+      Pro: { setup: 279.99, canone: 54.99 }
     };
-    var DEFAULTS = ["preventivi", "solleciti", "fornitori"];
+    var DEFAULTS = ["preventivi", "solleciti", "riconciliazione"];
     var pool = AGENTI.filter(function (a) { return a.calc && !a.premium; });
     var byId = {};
     pool.forEach(function (a) { byId[a.id] = a; });
