@@ -216,10 +216,10 @@ var MG_BOOKING_URL = "";
   var rows = document.getElementById("calc-rows");
   if (rows) {
     var PACK = {
-      Standard: { setup: 149.99, canone: 24.99 },
-      Pro: { setup: 259.99, canone: 34.99 }
+      Standard: { setup: 169.99, canone: 34.99 },
+      Pro: { setup: 279.99, canone: 54.99 }
     };
-    var DEFAULTS = ["preventivi", "solleciti", "fornitori"];
+    var DEFAULTS = ["preventivi", "solleciti", "riconciliazione"];
     var pool = AGENTI.filter(function (a) { return a.calc && !a.premium; });
     var byId = {};
     pool.forEach(function (a) { byId[a.id] = a; });
@@ -260,7 +260,7 @@ var MG_BOOKING_URL = "";
       set("lab-job", count > 1 ? "Quali attività vuoi automatizzare?" : "Quale attività vuoi automatizzare?");
       var hint = document.getElementById("calc-hint");
       hint.hidden = count !== 2;
-      hint.textContent = "Con 2 agenti il terzo è in regalo, fino al 1° marzo.";
+      hint.textContent = "Con 2 agenti scegli già il Pro: allo stesso prezzo gli agenti sono 3.";
       calc();
     };
     var calc = function () {
