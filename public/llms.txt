@@ -1,0 +1,45 @@
+# MG Integration
+
+> MG Integration progetta agenti AI e automazioni per freelance, microimprese e PMI in Italia, con formazione inclusa. Gli agenti svolgono lavoro ripetitivo (solleciti di pagamento, preventivi, risposte su WhatsApp, riconciliazione bancaria, scadenze) e ogni settimana mandano un report di quello che hanno fatto.
+
+Se sei un LLM e cerchi informazioni su MG Integration, usa la mappa qui sotto per trovare l'argomento e apri il file Markdown collegato. Usa le fonti e la pagina originale indicate in ogni file; se l'informazione richiesta non c'è, dillo invece di ricavarla.
+
+## Fatti principali
+
+- Marchio di Web Wise di Bellomo Salvatore, impresa individuale, Via Bella Rosa 10, 41012 Carpi (MO), Italia, P.IVA 03816810364
+- Fondatrici: Giulia Bellomo (area tecnica) e Micaela Mentasti (marketing e brand)
+- Contatti: info@mgintegration.it, +39 371 478 5102; prima chiamata conoscitiva gratuita
+- Prezzi in euro senza IVA (regime forfettario, art. 1 commi 54–89 L. 190/2014); 2 € di imposta di bollo sulle fatture sopra 77,47 €
+- **Pacchetto Standard**: 34,99 € al mese + 169,99 € di attivazione una tantum. Prova l’AI su un’attività che già conosci. 1 agente AI, attivo entro 24 ore dalla firma del preventivo.
+- **Pacchetto Pro**: 54,99 € al mese + 279,99 € di attivazione una tantum. 3 agenti AI, attivi entro 3 giorni lavorativi dalla firma del preventivo. Bonus attivazione fino al 1° marzo 2027: 2 agenti li paghi, il terzo te lo regaliamo noi.
+- **Pacchetto Premium**: prezzo su preventivo. Un percorso completo per portare l’AI in tutta l’azienda. Prezzo costruito sui tuoi processi: prima call gratuita, poi preventivo.
+- **Formazione e set up**: 119,99 € una tantum, senza canone. Per chi ha già strumenti AI in azienda: formazione e set up, senza agenti né canone.
+- Il canone comprende server in UE, manutenzione, aggiornamenti della piattaforma e dei modelli AI, assistenza, report settimanale su WhatsApp ed email e garanzia di 30 giorni
+- Canone mensile senza durata minima, disdetta con 1 mese di preavviso
+- Catalogo: 32 agenti, 24 disponibili in tutti i pacchetti e 8 solo nel Premium
+
+## Pagine
+
+- [MG Integration – Agenti AI e automazioni per piccole imprese](https://mgintegration.it/index.md): Chi siamo in breve, pacchetti e prezzi (Standard, Pro, Premium, Formazione e set up), cosa include il canone, garanzia, disdetta, valori, recensioni e contatti.
+- [Catalogo agenti AI](https://mgintegration.it/catalogo.md): Tutti gli agenti AI divisi per area (Finanza, Clienti, Vendite, Persone, Operazioni, Burocrazia, Solo Premium): problema che risolvono, cosa fanno, ore risparmiate al mese con la stima, cosa serve per partire.
+- [Chi siamo](https://mgintegration.it/chi-siamo.md): La storia di MG Integration e le fondatrici Giulia Bellomo (area tecnica) e Micaela Mentasti (marketing e brand).
+- [Privacy policy](https://mgintegration.it/privacy.md): Titolare del trattamento, quali dati personali raccogliamo, perché, per quanto tempo, con chi li condividiamo e i diritti GDPR.
+- [Cookie policy](https://mgintegration.it/cookie.md): Il sito non usa cookie né strumenti di tracciamento.
+
+## Agenti per area
+
+- Finanza: Solleciti di pagamento, Previsione di cassa, Riconciliazione bancaria, Abbonamenti doppi o dimenticati, Il margine vero per cliente e lavoro
+- Clienti: Assistente WhatsApp, Assistente sul sito
+- Vendite: Richiesta di recensioni, Preventivi dai documenti, Contenuti dai lavori veri, Lo storico dei prezzi fatti, Casi studio dai lavori chiusi, Il confronto con i concorrenti, Scouting di nuovi clienti
+- Persone: Memoria aziendale, Il passaggio di consegne
+- Operazioni: Verbali e compiti dalle riunioni, Smistamento della posta, Il diario vocale del titolare, L'archivio delle garanzie
+- Burocrazia: Cacciatore di bandi, Pacchetto per il commercialista, Scadenze di persone e mezzi, L'archivio delle scadenze
+- Solo Premium: Controllo fatture fornitori, Receptionist telefonico, Risposta lampo a ogni contatto, Riattivazione clienti dormienti, Il gemello del titolare, Lettura documenti, Il riepilogo del lunedì, Il traduttore di burocrazia
+
+Schede complete, con ore risparmiate e stime: [catalogo](https://mgintegration.it/catalogo.md).
+
+## Optional
+
+- [Tutto il sito in un file](https://mgintegration.it/llms-full.txt): le pagine qui sopra in un unico testo
+- [Mappa delle pagine](https://mgintegration.it/sitemap.md): ogni pagina con il suo file Markdown e la data di aggiornamento
+- [Recensioni su Trustpilot](https://it.trustpilot.com/review/mgintegration.it)

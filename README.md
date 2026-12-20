@@ -8,6 +8,7 @@ Sito statico di MG Integration, pubblicato su Netlify. Ogni push sul ramo `main`
 - `public/assets/js/agenti.js` — **unica fonte del catalogo agenti** (nomi, descrizioni, ore risparmiate, dati del calcolatore)
 - `public/assets/js/agenti-card.js` — l'HTML delle card, usato sia dal browser sia dallo script di build
 - `tools/prerender-catalogo.js` — scrive le card dentro `public/catalogo.html`, così il catalogo si legge anche senza JavaScript (Google, Bing, ChatGPT, Claude, Perplexity)
+- `tools/genera-markdown.js` — scrive le versioni Markdown delle pagine (`index.md`, `catalogo.md`, …), `llms.txt`, `llms-full.txt` e `sitemap.md` per gli assistenti AI. Sono generati a ogni deploy: **non modificarli a mano**, cambia le pagine HTML
 - `tools/controlla-dati-strutturati.js` — controlla che i dati strutturati (JSON-LD) siano validi e che ogni prezzo sia scritto anche nella pagina; se no, il deploy si ferma
 - `netlify.toml` — comando di build, cartella pubblicata, intestazioni
 
@@ -35,6 +36,14 @@ poi apri http://localhost:8000/catalogo.html (in locale servono gli indirizzi co
 - `chi-siamo.html`: AboutPage e le due fondatrici; `privacy.html` e `cookie.html`: breadcrumb
 
 **Se cambia il listino**, aggiorna i prezzi sia nel testo di `index.html` sia nel blocco JSON-LD in cima alla pagina: se non coincidono, il controllo ferma il deploy e resta online la versione precedente.
+
+## Assistenti AI (ChatGPT, Claude, Perplexity, Gemini…)
+
+- `public/robots.txt`: sito aperto a tutti, crawler AI indicati per nome, commenti che puntano a `llms.txt`
+- `public/llms.txt`: guida al sito per gli LLM, con i fatti principali (prezzi presi dai dati strutturati della home, agenti da `agenti.js`)
+- `public/*.md`: ogni pagina in Markdown, con intestazione `Link: rel="canonical"` verso la pagina HTML (in `netlify.toml`)
+- Se aggiungi una pagina: aggiungila a `PAGES` in `tools/genera-markdown.js`, a `public/sitemap.xml` e un blocco di intestazioni in `netlify.toml`
+- Alcuni fatti di `llms.txt` (sede, fondatrici, cosa comprende il canone, disdetta) sono scritti in `tools/genera-markdown.js`: se cambiano sul sito, aggiornali anche lì
 
 ## Modulo contatti
 

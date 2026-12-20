@@ -5,8 +5,9 @@
   publish = "public"
   # Riscrive le card degli agenti dentro catalogo.html a partire da assets/js/agenti.js,
   # così il catalogo è sempre aggiornato anche per chi non esegue JavaScript (crawler AI, Bing).
-  # Poi controlla che i prezzi dei dati strutturati siano gli stessi scritti nelle pagine.
-  command = "node tools/prerender-catalogo.js && node tools/controlla-dati-strutturati.js"
+  # Poi scrive le versioni Markdown, llms.txt e sitemap.md (tools/genera-markdown.js)
+  # e controlla dati strutturati e link del Markdown (tools/controlla-dati-strutturati.js).
+  command = "node tools/prerender-catalogo.js && node tools/genera-markdown.js && node tools/controlla-dati-strutturati.js"
 
 [build.environment]
   NODE_VERSION = "20"
@@ -24,3 +25,62 @@
   for = "/assets/*"
   [headers.values]
     Cache-Control = "public, max-age=604800"
+
+# File per assistenti AI: testo UTF-8, aggiornati a ogni deploy
+[[headers]]
+  for = "/llms.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/llms-full.txt"
+  [headers.values]
+    Content-Type = "text/plain; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
+[[headers]]
+  for = "/sitemap.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Cache-Control = "public, max-age=3600"
+
+# Versione Markdown di https://mgintegration.it/: la pagina HTML resta quella da indicizzare
+[[headers]]
+  for = "/index.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Link = "<https://mgintegration.it/>; rel=\"canonical\""
+    Cache-Control = "public, max-age=3600"
+
+# Versione Markdown di https://mgintegration.it/catalogo: la pagina HTML resta quella da indicizzare
+[[headers]]
+  for = "/catalogo.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Link = "<https://mgintegration.it/catalogo>; rel=\"canonical\""
+    Cache-Control = "public, max-age=3600"
+
+# Versione Markdown di https://mgintegration.it/chi-siamo: la pagina HTML resta quella da indicizzare
+[[headers]]
+  for = "/chi-siamo.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Link = "<https://mgintegration.it/chi-siamo>; rel=\"canonical\""
+    Cache-Control = "public, max-age=3600"
+
+# Versione Markdown di https://mgintegration.it/privacy: la pagina HTML resta quella da indicizzare
+[[headers]]
+  for = "/privacy.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Link = "<https://mgintegration.it/privacy>; rel=\"canonical\""
+    Cache-Control = "public, max-age=3600"
+
+# Versione Markdown di https://mgintegration.it/cookie: la pagina HTML resta quella da indicizzare
+[[headers]]
+  for = "/cookie.md"
+  [headers.values]
+    Content-Type = "text/markdown; charset=utf-8"
+    Link = "<https://mgintegration.it/cookie>; rel=\"canonical\""
+    Cache-Control = "public, max-age=3600"
