@@ -5,7 +5,8 @@
   publish = "public"
   # Riscrive le card degli agenti dentro catalogo.html a partire da assets/js/agenti.js,
   # così il catalogo è sempre aggiornato anche per chi non esegue JavaScript (crawler AI, Bing).
-  command = "node tools/prerender-catalogo.js"
+  # Poi controlla che i prezzi dei dati strutturati siano gli stessi scritti nelle pagine.
+  command = "node tools/prerender-catalogo.js && node tools/controlla-dati-strutturati.js"
 
 [build.environment]
   NODE_VERSION = "20"
