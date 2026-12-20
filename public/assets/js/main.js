@@ -48,7 +48,8 @@ var MG_BOOKING_URL = "";
 
   /* ---------- La porta: è l'ingresso del sito ----------
      Finché la porta è chiusa si vedono solo lo slogan e la porta (classe "locked" su <html>).
-     Toccando la porta (o lo slogan) si apre e compare tutto il resto del sito. */
+     Si apre da sola 2 secondi dopo il caricamento, o prima se la si tocca (o si tocca lo slogan),
+     e compare tutto il resto del sito. */
   var root = document.documentElement;
   var door = document.querySelector(".door");
   if (door && root.classList.contains("js")) {
@@ -72,6 +73,10 @@ var MG_BOOKING_URL = "";
     };
     if (root.classList.contains("locked")) {
       if (content) content.inert = true;
+      // la porta si apre da sola 2 secondi dopo il caricamento (si può sempre aprire prima toccandola)
+      var autoOpen = function () { setTimeout(function () { openDoor(); }, 2000); };
+      if (document.readyState === "complete") autoOpen();
+      else window.addEventListener("load", autoOpen);
     } else {
       // arrivo da un link (es. index.html#contatti): porta già aperta
       door.classList.add("open");
